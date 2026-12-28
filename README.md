@@ -6,21 +6,18 @@
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
 
-<img src="./assets/workspace.png" width="100%" alt="Pixel-art workspace at night: a developer in headphones facing a commit graph, with Gwalior Fort outside the window and a cat asleep on the desk" />
+<img src="./assets/workspace.gif" width="100%" alt="Animated pixel-art workspace at night: a developer in headphones facing a commit graph, with Gwalior Fort outside the window and a cat asleep on the desk" />
 
 </div>
 
 ## `~/about`
 
-```console
-manshi@gwalior:~$ cat about.txt
-B.Tech Computer Science and Design, MITS Gwalior (2025–2029)
-
-I build   interactive web applications and modern interfaces
-I care    about developer tools that make hard things easier to see
-I explore UI/UX, Three.js and creative engineering
-Also      Social Media Manager, college ML Research Club
-```
+<p align="center">
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/about-mobile.svg" />
+<img src="./assets/about.svg" width="100%" alt="About Manshi Gupta: I like turning ideas into interfaces that people can use, explore and enjoy. B.Tech Computer Science and Design, MITS Gwalior (2025–2029). I build interactive web applications and modern interfaces. Exploring developer tools, UI/UX, Three.js and creative engineering. Social Media Manager, college ML Research Club." />
+</picture>
+</p>
 
 ## `~/stack`
 
@@ -49,84 +46,6 @@ Also      Social Media Manager, college ML Research Club
 <img src="https://img.shields.io/badge/VS_Code-161B36?style=flat-square" height="26" alt="VS Code" />
 <img src="https://img.shields.io/badge/Canva-161B36?style=flat-square" height="26" alt="Canva" />
 <img src="https://img.shields.io/badge/Vercel-161B36?style=flat-square&logo=vercel&logoColor=61C9B5" height="26" alt="Vercel" />
-
-## `~/projects`
-
-### [Git Version Control Visualizer](https://github.com/ui-manshi/interactive-git-visualizer)
-
-See a repository the way Git does. It reads Git’s objects directly, without asking the `git` CLI for history, and lets you explore the commit graph, files, diffs, blame and merges.
-
-`Next.js` `React Flow` `TypeScript` `Tailwind CSS`<br />
-[**Live demo**](https://git-visualizer-drnc.onrender.com/) | [Source](https://github.com/ui-manshi/interactive-git-visualizer) | [XERJ Corpus Hub contributor profile](https://hub.xerj.org/contributors/ui-manshi)
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**NexCart Atelier**
-
-Fashion e-commerce site with authentication, cart, checkout, Razorpay payments and an admin panel.
-
-`HTML` `CSS` `JavaScript` `Supabase`
-
-[Live](https://nexcart-atelier.vercel.app) | [Source](https://github.com/ui-manshi/nexcart-atelier)
-
-</td>
-<td width="50%" valign="top">
-
-**Lakshya IAS**
-
-Responsive single-page website for a civil services coaching institute.
-
-`HTML` `CSS` `JavaScript`
-
-[Live](https://lakshya-ias-website.vercel.app) | [Source](https://github.com/ui-manshi/Lakshya-IAS-Website)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**HackNova 2026**
-
-Landing page for a fictional 48-hour hackathon, with GSAP scroll animation and Lenis smooth scrolling.
-
-`HTML` `CSS` `JavaScript` `GSAP`
-
-[Live](https://hackathonwebsite-rust.vercel.app) | [Source](https://github.com/ui-manshi/hackathonwebsite)
-
-</td>
-<td width="50%" valign="top">
-
-**Ferrari 3D Landing Page**
-
-A cinematic 3D automotive experience for the web.
-
-`React` `Three.js`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**TravelIn** (team project, three developers)
-
-Travel organizer that fetches flight prices and hotel listings through RapidAPI.
-
-`HTML` `CSS` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-**Portfolio**
-
-My personal site, with projects, skills and contact details.
-
-[Live](https://manshi-gupta-portfolio.netlify.app/) | [Source](https://github.com/ui-manshi/Portfolio)
-
-</td>
-</tr>
-</table>
 
 ## `~/activity`
 

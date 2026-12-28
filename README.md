@@ -1,8 +1,8 @@
 <div align="center">
 
-<h1>Hey, I’m Manshi Gupta <code>&gt;_</code></h1>
+<img src="./assets/typewriter.svg" width="380" alt="Frontend developer in the making. I build interactive web experiences and like the place where code meets design." />
 
-<p>Frontend developer in the making. I build interactive web experiences<br />and like the place where code meets design.</p>
+<h1>Hey, I’m Manshi Gupta <code>&gt;_</code></h1>
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
 
@@ -11,6 +11,9 @@
 </div>
 
 <br />
+
+<p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
+
 <br />
 
 <table width="100%">
@@ -38,6 +41,12 @@
 </td>
 </tr>
 </table>
+
+<br />
+
+<p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
+
+<br />
 
 ## `~/stack`
 
@@ -67,6 +76,12 @@
 <img src="https://img.shields.io/badge/Canva-161B36?style=flat-square" height="26" alt="Canva" />
 <img src="https://img.shields.io/badge/Vercel-161B36?style=flat-square&logo=vercel&logoColor=61C9B5" height="26" alt="Vercel" />
 
+<br />
+
+<p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
+
+<br />
+
 ## `~/activity`
 
 <div align="center">
@@ -79,6 +94,12 @@
 <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ui-manshi&bg_color=0F1429&color=C5CBE6&line=A78BFA&point=61C9B5&area=true&area_color=5D4E86&title_color=61C9B5&hide_border=true" alt="Contribution graph" />
 
 </div>
+
+<br />
+
+<p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
+
+<br />
 
 ## `~/connect`
 

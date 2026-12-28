@@ -10,14 +10,23 @@
 
 </div>
 
-## `~/about`
+<table width="100%">
+<tr>
+<td width="48%" valign="middle">
 
-<p align="center">
-<picture>
-<source media="(max-width: 600px)" srcset="./assets/about-mobile.svg" />
-<img src="./assets/about.svg" width="100%" alt="About Manshi Gupta: I like turning ideas into interfaces that people can use, explore and enjoy. B.Tech Computer Science and Design, MITS Gwalior (2025–2029). I build interactive web applications and modern interfaces. Exploring developer tools, UI/UX, Three.js and creative engineering. Social Media Manager, college ML Research Club." />
-</picture>
-</p>
+<h3>📌 About Me</h3>
+
+<p>🎓 B.Tech CS &amp; Design, MITS Gwalior (2025–2029)</p>
+<p>🌱 Open Source Contributor</p>
+<p>🤖 Exploring MCP and agentic pipelines</p>
+<p>🎯 Goal: SDE / Agentic AI Engineer</p>
+
+</td>
+<td width="52%" valign="middle" align="center">
+<img src="./assets/manshi-pixel-portrait.gif" width="100%" alt="Monochrome pixel portrait of Manshi Gupta assembling from tiny white pixels" />
+</td>
+</tr>
+</table>
 
 ## `~/stack`
 

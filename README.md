@@ -53,31 +53,12 @@
 
 ## `~/stack`
 
-**Languages**<br />
-<img src="https://img.shields.io/badge/C-161B36?style=flat-square&logo=c&logoColor=61C9B5" height="26" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-161B36?style=flat-square&logo=cplusplus&logoColor=61C9B5" height="26" alt="C++" />
-<img src="https://img.shields.io/badge/Python-161B36?style=flat-square&logo=python&logoColor=61C9B5" height="26" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-161B36?style=flat-square&logo=javascript&logoColor=61C9B5" height="26" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-161B36?style=flat-square&logo=typescript&logoColor=61C9B5" height="26" alt="TypeScript" />
-
-**Frontend**<br />
-<img src="https://img.shields.io/badge/HTML5-161B36?style=flat-square&logo=html5&logoColor=61C9B5" height="26" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-161B36?style=flat-square&logo=css&logoColor=61C9B5" height="26" alt="CSS3" />
-<img src="https://img.shields.io/badge/React-161B36?style=flat-square&logo=react&logoColor=61C9B5" height="26" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-161B36?style=flat-square&logo=nextdotjs&logoColor=61C9B5" height="26" alt="Next.js" />
-<img src="https://img.shields.io/badge/Three.js-161B36?style=flat-square&logo=threedotjs&logoColor=61C9B5" height="26" alt="Three.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-161B36?style=flat-square&logo=tailwindcss&logoColor=61C9B5" height="26" alt="Tailwind CSS" />
-
-**Backend and database**<br />
-<img src="https://img.shields.io/badge/Supabase-161B36?style=flat-square&logo=supabase&logoColor=61C9B5" height="26" alt="Supabase" />
-<img src="https://img.shields.io/badge/PostgreSQL-161B36?style=flat-square&logo=postgresql&logoColor=61C9B5" height="26" alt="PostgreSQL via Supabase" />
-
-**Tools**<br />
-<img src="https://img.shields.io/badge/Git-161B36?style=flat-square&logo=git&logoColor=61C9B5" height="26" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-161B36?style=flat-square&logo=github&logoColor=61C9B5" height="26" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-161B36?style=flat-square" height="26" alt="VS Code" />
-<img src="https://img.shields.io/badge/Canva-161B36?style=flat-square" height="26" alt="Canva" />
-<img src="https://img.shields.io/badge/Vercel-161B36?style=flat-square&logo=vercel&logoColor=61C9B5" height="26" alt="Vercel" />
+<p align="center">
+<picture>
+<source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg" />
+<img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Core Frontend: React.js, Next.js, HTML5, CSS3, Tailwind CSS, Three.js, Vite, Responsive Web Design, UI/UX Design. Backend &amp; Database: Node.js, Express.js, Supabase, MySQL, MongoDB. Programming Languages: C, C++, TypeScript, JavaScript, Python (learning). Tools &amp; Development: Git, GitHub, VS Code, Docker. Cloud &amp; Deployment: Vercel, Render, AWS." />
+</picture>
+</p>
 
 <br />
 

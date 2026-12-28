@@ -51,7 +51,7 @@
 
 <br />
 
-## `~/stack`
+## Tech Stack
 
 <p align="center">
 <picture>
@@ -66,7 +66,7 @@
 
 <br />
 
-## `~/activity`
+## GitHub Activity
 
 <div align="center">
 
@@ -85,14 +85,16 @@
 
 <br />
 
-## `~/connect`
+## Connect With Me
 
 <div align="center">
 
-<a href="https://manshi-gupta-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-161B36?style=flat-square&logo=netlify&logoColor=61C9B5" height="26" alt="Portfolio" /></a>
-<a href="https://github.com/ui-manshi"><img src="https://img.shields.io/badge/GitHub-161B36?style=flat-square&logo=github&logoColor=61C9B5" height="26" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/manshi-gupta-b980ab3a2/"><img src="https://img.shields.io/badge/LinkedIn-161B36?style=flat-square" height="26" alt="LinkedIn" /></a>
-<a href="mailto:25cd1ma77@gmail.com"><img src="https://img.shields.io/badge/Email-161B36?style=flat-square&logo=gmail&logoColor=61C9B5" height="26" alt="Email" /></a>
+<p>
+<a href="https://manshi-gupta-portfolio.netlify.app/"><img src="./assets/connect-portfolio.svg" width="170" alt="Portfolio" /></a>
+<a href="https://github.com/ui-manshi"><img src="./assets/connect-github.svg" width="170" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/manshi-gupta-b980ab3a2/"><img src="./assets/connect-linkedin.svg" width="170" alt="LinkedIn" /></a>
+<a href="mailto:25cd1ma77@gmail.com"><img src="./assets/connect-email.svg" width="170" alt="Email" /></a>
+</p>
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
 

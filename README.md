@@ -1,6 +1,11 @@
 <div align="center">
 
-<h1><img src="./assets/name-typewriter.svg" width="420" alt="Hey, I’m Manshi Gupta" /></h1>
+<p>
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="./assets/name-typewriter-light.svg" />
+<img src="./assets/name-typewriter-dark.svg" width="380" alt="Hey, I’m Manshi Gupta" />
+</picture>
+</p>
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
 

@@ -10,23 +10,26 @@
 
 </div>
 
+<br />
+<br />
+
 <table width="100%">
 <tr>
 <td width="48%" valign="middle">
 
 <h3>📌 About Me</h3>
 
-<p>Hey! I'm Manshi, a Computer Science and Design undergraduate at MITS Gwalior. I'm passionate about building interactive web experiences, exploring creative technologies, and turning ideas into thoughtful digital products. I enjoy experimenting with modern frontend technologies, understanding how things work behind the scenes, and continuously learning through hands-on projects.</p>
+<p>Hey! I'm Manshi, a Computer Science and Design undergraduate at MITS Gwalior. I enjoy building interactive web experiences, exploring creative technologies, and creating meaningful digital products.</p>
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
+<br />
 
 <ul>
-<li>🎓 <b>Education:</b> B.Tech in Computer Science and Design at MITS Gwalior (2025–2029).</li>
-<li>💻 <b>Interests:</b> Frontend Development, UI/UX Design and Interactive Web Experiences.</li>
-<li>⚡ <b>Currently Exploring:</b> <code>MCP</code>, <code>Agentic AI</code> and modern developer tools.</li>
+<li>💻 <b>Interests:</b> Frontend Development, UI/UX Design, and Interactive Web Experiences.</li>
+<li>⚡ <b>Currently Exploring:</b> <code>MCP</code>, <code>Agentic AI</code>, and modern developer tools.</li>
 <li>🛠️ <b>Building:</b> Creative web applications and interactive developer-focused projects.</li>
-<li>🌱 <b>Growth:</b> Learning, experimenting and contributing to the developer community.</li>
-<li>🎯 <b>Career Goal:</b> Aspiring Software Development Engineer with an interest in Agentic AI.</li>
+<li>🌱 <b>Open Source &amp; Recognition:</b> Git Version Control Visualizer featured in <a href="https://hub.xerj.org/contributors/ui-manshi">XERJ Corpus Hub</a>, with my “Add dragbar” implementation as a code reference for AI agents.</li>
+<li>🎯 <b>Career Goal:</b> Aspiring Software Development Engineer (SDE) with an interest in Agentic AI.</li>
 </ul>
 
 </td>

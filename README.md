@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/typewriter.svg" width="380" alt="Frontend developer in the making. I build interactive web experiences and like the place where code meets design." />
-
-<h1>Hey, I’m Manshi Gupta <code>&gt;_</code></h1>
+<h1><img src="./assets/name-typewriter.svg" width="420" alt="Hey, I’m Manshi Gupta" /></h1>
 
 <p align="center"><img src="./assets/pixel-divider.png" width="100%" alt="" /></p>
 
